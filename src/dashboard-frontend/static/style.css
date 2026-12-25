@@ -1,0 +1,182 @@
+/* Base Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header and Footer Styles */
+header, footer {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: #0056b3;
+}
+
+/* Main Grid Layout */
+main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Section Styles */
+section {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Section Headers */
+h2 {
+    color: #0056b3;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Temperature Chart Styles */
+#temperature-chart-section {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+.chart-container {
+    position: relative;
+    height: 350px;
+    width: 100%;
+}
+
+#temperatureChart {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/* Button Styles */
+button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-right: 5px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Input Controls */
+input[type="range"] {
+    width: 80%;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+#slider-value {
+    vertical-align: middle;
+    font-weight: bold;
+}
+
+/* Control Panel Styles */
+#mode-controls button,
+#alarm-controls button {
+    min-width: 150px;
+}
+
+#manual-window-controls {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+#manual-window-controls h3 {
+    margin-top: 0;
+    color: #0056b3;
+}
+
+/* Alarm Button Specific Styles */
+#btn-reset-alarm {
+    background-color: #dc3545;
+}
+
+#btn-reset-alarm:hover {
+    background-color: #c82333;
+}
+
+/* System State Indicator Styles */
+.state-normal { 
+    color: green; 
+    font-weight: bold; 
+}
+
+.state-hot { 
+    color: orange; 
+    font-weight: bold; 
+}
+
+.state-too-hot { 
+    color: red; 
+    font-weight: bold; 
+}
+
+.state-alarm {
+    color: white;
+    background-color: red;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* Utility Classes */
+.hidden {
+    display: none !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+    
+    body {
+        padding: 10px;
+    }
+    
+    .chart-container {
+        height: 250px;
+    }
+    
+    input[type="range"] {
+        width: 70%;
+    }
+    
+    button {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    
+    #mode-controls button,
+    #alarm-controls button {
+        min-width: auto;
+    }
+}
